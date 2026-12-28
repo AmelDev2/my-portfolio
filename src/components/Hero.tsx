@@ -93,7 +93,7 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
             <Link
-              to="resume"
+              to="/resume"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-xl bg-(--bg-secondary) text-(--text-primary) font-semibold border border-(--border-color) hover:border-(--accent-burgundy) transition-all"
